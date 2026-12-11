@@ -1,1 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official academic website of Parisa Azimi, Neurosurgeon, Spine Surgeon and Neuroscience Researcher.">
+<title>Parisa Azimi | Neurosurgeon & Researcher</title>
+<style>
+:root {
+  --navy:#10243e;
+  --blue:#2875a8;
+  --light:#f3f7fb;
+  --text:#26364a;
+  --muted:#68788b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  line-height:1.7;
+  background:white;
+}
+header{
+  background:var(--navy);
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.logo{font-size:21px;font-weight:bold}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#e5edf5;text-decoration:none;font-size:14px}
+nav a:hover{color:#79c5ed}
+.hero{
+  background:linear-gradient(120deg,#10243e,#245779);
+  color:white;
+  padding:95px 9%;
+}
+.hero-content{max-width:850px}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.15;margin:0 0 15px}
+.hero h2{font-size:23px;font-weight:400;color:#c5e4f4}
+.hero p{font-size:17px;max-width:720px;color:#e4edf5}
+.button{
+  display:inline-block;
+  margin:15px 10px 0 0;
+  padding:11px 22px;
+  border-radius:5px;
+  background:#fff;
+  color:var(--navy);
+  text-decoration:none;
+  font-weight:bold;
+}
+.button.outline{background:transparent;color:white;border:1px solid white}
+section{padding:65px 9%}
+section:nth-child(even){background:var(--light)}
+.container{max-width:1100px;margin:auto}
+.section-title{color:var(--navy);font-size:30px;margin:0 0 25px}
+.intro{max-width:850px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:20px;
+}
+.card{
+  background:white;
+  border:1px solid #e1e8ef;
+  padding:24px;
+  border-radius:9px;
+  box-shadow:0 5px 18px rgba(20,40,65,.04);
+}
+.card h3{color:var(--blue);margin-top:0}
+.card p{color:var(--muted);font-size:15px}
+.tag{
+  display:inline-block;
+  background:#e7f1f8;
+  color:#245779;
+  padding:5px 11px;
+  border-radius:20px;
+  font-size:13px;
+  margin:4px;
+}
+ul{padding-left:22px}
+li{margin-bottom:9px}
+a{color:var(--blue)}
+.contact{
+  background:var(--navy);
+  color:white;
+  text-align:center;
+}
+.contact h2{color:white}
+.contact a{color:#a9dcf5}
+footer{
+  text-align:center;
+  padding:22px;
+  background:#0a192b;
+  color:#b9c8d8;
+  font-size:13px;
+}
+@media(max-width:600px){
+ header{padding:18px 5%}
+ nav{gap:12px}
+ section{padding:48px 6%}
+ .hero{padding:65px 7%}
+}
+</style>
+</head>
+<body>
 
+<header>
+  <div class="logo">Parisa Azimi, MD, PhD</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#clinical">Clinical</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <p>ACADEMIC & CLINICAL PROFILE</p>
+    <h1>Parisa Azimi</h1>
+    <h2>Neurosurgeon | Spine Surgeon | Neuroscience Researcher</h2>
+    <p>
+      Faculty Member, Alborz University of Medical Sciences.
+      Dedicated to advancing neurosurgery, spinal disorders,
+      neuroscience research, and evidence-based clinical practice.
+    </p>
+    <a class="button" href="#about">Explore My Profile</a>
+    <a class="button outline" href="#research">Research Interests</a>
+  </div>
+</div>
+
+<section id="about">
+ <div class="container">
+  <h2 class="section-title">About Me</h2>
+  <div class="intro">
+   <p>
+    I am a neurosurgeon and spine surgeon with advanced training
+    in spine surgery and a PhD in Neuroscience. I serve as a
+    faculty member at Alborz University of Medical Sciences.
+   </p>
+   <p>
+    My academic interests focus on the intersection of clinical
+    neurosurgery, neuroscience, translational research, and
+    emerging computational technologies in medicine.
+   </p>
+   <p>
+    My goal is to contribute to improved patient care through
+    clinical research, interdisciplinary collaboration, and
+    scientific innovation.
+   </p>
+  </div>
+ </div>
+</section>
+
+<section id="clinical">
+ <div class="container">
+  <h2 class="section-title">Clinical & Academic Expertise</h2>
+  <div class="grid">
+   <div class="card">
+    <h3>Neurosurgery</h3>
+    <p>Clinical neurosurgery and management of neurological and neurosurgical disorders.</p>
+   </div>
+   <div class="card">
+    <h3>Spine Surgery</h3>
+    <p>Spinal disorders, degenerative spine conditions, and surgical treatment of spinal diseases.</p>
+   </div>
+   <div class="card">
+    <h3>Academic Medicine</h3>
+    <p>Medical education, clinical research, academic development, and scientific collaboration.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="research">
+ <div class="container">
+  <h2 class="section-title">Research Interests</h2>
+  <div class="grid">
+   <div class="card">
+    <h3>Neuroscience</h3>
+    <p>Translational neuroscience and molecular mechanisms of neurological disorders.</p>
+   </div>
+   <div class="card">
+    <h3>Amyotrophic Lateral Sclerosis</h3>
+    <p>Gene-network analysis, transcriptomics, cellular heterogeneity, and computational approaches in ALS research.</p>
+   </div>
+   <div class="card">
+    <h3>Artificial Intelligence in Medicine</h3>
+    <p>Machine learning, explainable AI, and computational methods for clinical and biomedical research.</p>
+   </div>
+   <div class="card">
+    <h3>Gamma Knife Radiosurgery</h3>
+    <p>Radiosurgical treatment planning, normal-brain dosimetry, and optimization strategies.</p>
+   </div>
+   <div class="card">
+    <h3>Spinal Research</h3>
+    <p>Clinical outcomes, spinal imaging, surgical techniques, and evidence-based spine care.</p>
+   </div>
+   <div class="card">
+    <h3>Clinical Research</h3>
+    <p>Systematic reviews, clinical evidence synthesis, and multidisciplinary research projects.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="publications">
+ <div class="container">
+  <h2 class="section-title">Scientific Publications</h2>
+  <p>
+   My scientific publications and citation record can be accessed
+   through the following academic profiles.
+  </p>
+  <div class="grid">
+   <div class="card">
+    <h3>Google Scholar</h3>
+    <p>Scientific publications, citations, and research impact.</p>
+    <a href="https://scholar.google.com/citations?user=GzNC4sIAAAAJ&hl=en" target="_blank">View Google Scholar →</a>
+   </div>
+   <div class="card">
+    <h3>iSID Research Profile</h3>
+    <p>Academic profile and research activities.</p>
+    <a href="https://isid.research.ac.ir/Parisa_Azimi" target="_blank">View iSID Profile →</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="affiliations">
+ <div class="container">
+  <h2 class="section-title">Academic Affiliations</h2>
+  <div class="card">
+   <h3>Alborz University of Medical Sciences</h3>
+   <p>Faculty Member</p>
+   <h3>Neuroscience Research Center</h3>
+   <p>Shahid Beheshti University of Medical Sciences</p>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="container">
+  <h2>Academic Collaboration & Contact</h2>
+  <p>
+   I welcome academic communication and research collaborations
+   in neurosurgery, spine surgery, neuroscience, and biomedical research.
+  </p>
+  <p>
+   <a href="https://scholar.google.com/citations?user=GzNC4sIAAAAJ&hl=en" target="_blank">Google Scholar</a>
+   &nbsp; | &nbsp;
+   <a href="https://isid.research.ac.ir/Parisa_Azimi" target="_blank">iSID</a>
+  </p>
+ </div>
+</section>
+
+<footer>
+ © 2026 Parisa Azimi. All rights reserved.
+</footer>
+
+</body>
+</html>
