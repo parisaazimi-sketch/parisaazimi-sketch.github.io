@@ -1,654 +1,493 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Academic and clinical profile of Parisa Azimi, Neurosurgeon and Spine Surgeon">
+<title>Parisa Azimi | Neurosurgeon & Spine Surgeon</title>
 
-<meta name="description" content="Academic and clinical profile of Parisa Azimi, MD, PhD, Neurosurgeon, Spine Surgeon and Neuroscience Researcher.">
-
-<meta name="author" content="Parisa Azimi">
-
-<title>Parisa Azimi, MD, PhD | Neurosurgeon & Spine Surgeon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --navy: #10243e;
-  --blue: #2875a8;
-  --light: #f3f7fb;
-  --text: #26364a;
-  --muted: #68788b;
-  --white: #ffffff;
+  --navy:#10243e;
+  --blue:#2875a8;
+  --light:#f3f7fb;
+  --text:#26364a;
+  --muted:#68788b;
 }
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
 body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  color: var(--text);
-  line-height: 1.7;
-  background: white;
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  line-height:1.7;
 }
-
-/* HEADER */
-
 header {
-  background: var(--navy);
-  color: white;
-  padding: 18px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
+  background:var(--navy);
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
 }
-
-.logo {
-  font-size: 21px;
-  font-weight: bold;
+.logo {font-size:21px;font-weight:bold}
+.header-actions {display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav {display:flex;gap:20px;flex-wrap:wrap}
+nav a {color:#e5edf5;text-decoration:none;font-size:14px}
+nav a:hover {color:#79c5ed}
+.lang-btn {
+  border:1px solid white;
+  background:transparent;
+  color:white;
+  border-radius:6px;
+  padding:8px 15px;
+  font-weight:bold;
+  cursor:pointer;
 }
-
-nav {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-nav a {
-  color: #e5edf5;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #79c5ed;
-}
-
-/* HERO SECTION */
+.lang-btn:hover {background:white;color:var(--navy)}
 
 .hero {
-  background: linear-gradient(120deg, #10243e, #245779);
-  color: white;
-  padding: 75px 9%;
+  background:linear-gradient(120deg,#10243e,#245779);
+  color:white;
+  padding:75px 9%;
 }
-
 .hero-content {
-  max-width: 1150px;
-  margin: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 45px;
+  max-width:1150px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:45px;
 }
-
-.hero-text {
-  flex: 1;
-}
-
-.hero h1 {
-  font-size: clamp(36px, 6vw, 58px);
-  line-height: 1.15;
-  margin: 0 0 15px;
-}
-
-.hero h2 {
-  font-size: 22px;
-  font-weight: 400;
-  color: #c5e4f4;
-}
-
-.hero p {
-  font-size: 17px;
-  max-width: 700px;
-  color: #e4edf5;
-}
-
+.hero-text {flex:1}
+.hero h1 {font-size:clamp(36px,6vw,58px);line-height:1.15;margin:0 0 15px}
+.hero h2 {font-size:22px;font-weight:400;color:#c5e4f4}
+.hero p {font-size:17px;max-width:700px;color:#e4edf5}
 .profile-photo {
-  width: 300px;
-  height: 340px;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 18px;
-  border: 4px solid rgba(255,255,255,.8);
-  box-shadow: 0 12px 30px rgba(0,0,0,.25);
-  flex-shrink: 0;
+  width:300px;
+  height:340px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:18px;
+  border:4px solid white;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
 }
-
 .button {
-  display: inline-block;
-  margin: 15px 10px 0 0;
-  padding: 11px 22px;
-  border-radius: 5px;
-  background: white;
-  color: var(--navy);
-  text-decoration: none;
-  font-weight: bold;
+  display:inline-block;
+  margin:15px 10px 0 0;
+  padding:11px 22px;
+  border-radius:5px;
+  background:white;
+  color:var(--navy);
+  text-decoration:none;
+  font-weight:bold;
 }
+.button.outline {background:transparent;color:white;border:1px solid white}
 
-.button.outline {
-  background: transparent;
-  color: white;
-  border: 1px solid white;
-}
-
-.button:hover {
-  opacity: .85;
-}
-
-/* GENERAL SECTIONS */
-
-section {
-  padding: 65px 9%;
-}
-
-section:nth-of-type(even) {
-  background: var(--light);
-}
-
-.container {
-  max-width: 1100px;
-  margin: auto;
-}
-
-.section-title {
-  color: var(--navy);
-  font-size: 30px;
-  margin: 0 0 25px;
-}
-
-.intro {
-  max-width: 900px;
-}
-
+section {padding:65px 9%}
+section:nth-of-type(even) {background:var(--light)}
+.container {max-width:1100px;margin:auto}
+.section-title {color:var(--navy);font-size:30px;margin:0 0 25px}
+.intro {max-width:900px}
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 20px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:20px;
 }
-
 .card {
-  background: white;
-  border: 1px solid #e1e8ef;
-  padding: 24px;
-  border-radius: 9px;
-  box-shadow: 0 5px 18px rgba(20,40,65,.04);
-  transition: transform .2s, box-shadow .2s;
+  background:white;
+  border:1px solid #e1e8ef;
+  padding:24px;
+  border-radius:9px;
+  box-shadow:0 5px 18px rgba(20,40,65,.04);
 }
-
-.card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 9px 25px rgba(20,40,65,.09);
-}
-
-.card h3 {
-  color: var(--blue);
-  margin-top: 0;
-}
-
-.card p {
-  color: var(--muted);
-  font-size: 15px;
-}
-
-a {
-  color: var(--blue);
-}
-
-/* CONTACT */
-
-.contact {
-  background: var(--navy);
-  color: white;
-  text-align: center;
-}
-
-.contact h2 {
-  color: white;
-}
-
-.contact p {
-  color: #e4edf5;
-}
-
-.contact a {
-  color: #a9dcf5;
-  text-decoration: none;
-}
-
-.contact a:hover {
-  text-decoration: underline;
-}
-
-/* FOOTER */
-
+.card h3 {color:var(--blue);margin-top:0}
+.card p {color:var(--muted);font-size:15px}
+a {color:var(--blue)}
+.contact {background:var(--navy);color:white;text-align:center}
+.contact h2 {color:white}
+.contact p {color:#e4edf5}
+.contact a {color:#a9dcf5;text-decoration:none}
 footer {
-  text-align: center;
-  padding: 22px;
-  background: #0a192b;
-  color: #b9c8d8;
-  font-size: 13px;
+  text-align:center;
+  padding:22px;
+  background:#0a192b;
+  color:#b9c8d8;
+  font-size:13px;
 }
 
-/* MOBILE RESPONSIVE */
+/* Persian / RTL */
+html[dir="rtl"] body {
+  font-family:"Vazirmatn",Tahoma,sans-serif;
+}
+html[dir="rtl"] header,
+html[dir="rtl"] .header-actions,
+html[dir="rtl"] nav,
+html[dir="rtl"] .hero-content {
+  direction:rtl;
+}
+html[dir="rtl"] .hero-text,
+html[dir="rtl"] section:not(.contact),
+html[dir="rtl"] .card {
+  text-align:right;
+}
+html[dir="rtl"] .button {margin:15px 0 0 10px}
+html[dir="rtl"] .contact,
+html[dir="rtl"] footer {text-align:center}
 
-@media(max-width: 700px) {
-
-  header {
-    padding: 18px 5%;
-    justify-content: center;
-    text-align: center;
-  }
-
-  nav {
-    justify-content: center;
-    gap: 13px;
-  }
-
-  .hero {
-    padding: 55px 7%;
-  }
-
+@media(max-width:700px) {
+  header {justify-content:center;text-align:center}
+  .header-actions {justify-content:center}
+  nav {justify-content:center;gap:13px}
+  .hero {padding:55px 7%}
   .hero-content {
-    flex-direction: column-reverse;
-    text-align: center;
-    gap: 25px;
+    flex-direction:column-reverse;
+    text-align:center;
   }
-
-  .hero-text {
-    width: 100%;
-  }
-
-  .hero p {
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .profile-photo {
-    width: 230px;
-    height: 260px;
-  }
-
-  section {
-    padding: 48px 6%;
-  }
-
-  .section-title {
-    font-size: 26px;
-  }
-
+  .hero-text {width:100%}
+  .hero p {margin-left:auto;margin-right:auto}
+  .profile-photo {width:230px;height:260px}
+  section {padding:48px 6%}
+  html[dir="rtl"] .hero-text {text-align:center}
 }
-
 </style>
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
-
 <header>
+  <div class="logo">Parisa Azimi, MD, PhD</div>
 
-  <div class="logo">
-    Parisa Azimi, MD, PhD
+  <div class="header-actions">
+    <nav aria-label="Main navigation">
+      <a href="#about" data-en="About" data-fa="درباره من">About</a>
+      <a href="#clinical" data-en="Clinical" data-fa="حوزه‌های تخصصی">Clinical</a>
+      <a href="#research" data-en="Research" data-fa="پژوهش">Research</a>
+      <a href="#publications" data-en="Publications" data-fa="انتشارات">Publications</a>
+      <a href="#affiliations" data-en="Academic" data-fa="وابستگی‌های دانشگاهی">Academic</a>
+      <a href="#contact" data-en="Contact" data-fa="ارتباط">Contact</a>
+    </nav>
+
+    <button class="lang-btn" id="languageToggle" type="button">
+      فارسی
+    </button>
   </div>
-
-  <nav>
-    <a href="#about">About</a>
-    <a href="#clinical">Clinical</a>
-    <a href="#research">Research</a>
-    <a href="#publications">Publications</a>
-    <a href="#affiliations">Academic</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
 </header>
 
-
-<!-- HERO / MAIN PROFILE -->
-
 <div class="hero">
-
   <div class="hero-content">
 
     <div class="hero-text">
-
-      <p>ACADEMIC & CLINICAL PROFILE</p>
+      <p data-en="ACADEMIC & CLINICAL PROFILE"
+         data-fa="سوابق دانشگاهی و بالینی">
+        ACADEMIC & CLINICAL PROFILE
+      </p>
 
       <h1>Parisa Azimi</h1>
 
-      <h2>
-        Neurosurgeon | Spine Surgeon |
-        Neuroscience Researcher
+      <h2 data-en="Neurosurgeon | Spine Surgeon | Neuroscience Researcher"
+          data-fa="جراح مغز و اعصاب | جراح ستون فقرات | پژوهشگر علوم اعصاب">
+        Neurosurgeon | Spine Surgeon | Neuroscience Researcher
       </h2>
 
-      <p>
-        Faculty Member, Alborz University of Medical Sciences.
-        Dedicated to advancing neurosurgery, spinal disorders,
-        neuroscience research, and evidence-based clinical practice.
+      <p data-en="Faculty Member, Alborz University of Medical Sciences. Dedicated to advancing neurosurgery, spinal disorders, neuroscience research, and evidence-based clinical practice."
+         data-fa="عضو هیئت علمی دانشگاه علوم پزشکی البرز. علاقه‌مند به ارتقای دانش و خدمات جراحی مغز و اعصاب، بیماری‌های ستون فقرات، پژوهش در علوم اعصاب و توسعه پزشکی مبتنی بر شواهد.">
+        Faculty Member, Alborz University of Medical Sciences. Dedicated to advancing neurosurgery, spinal disorders, neuroscience research, and evidence-based clinical practice.
       </p>
 
-      <a class="button" href="#about">
+      <a class="button" href="#about"
+         data-en="Explore My Profile"
+         data-fa="مشاهده سوابق من">
         Explore My Profile
       </a>
 
-      <a class="button outline" href="#research">
+      <a class="button outline" href="#research"
+         data-en="Research Interests"
+         data-fa="حوزه‌های پژوهشی">
         Research Interests
       </a>
-
     </div>
 
-    <img
-      src="1788245009807.jfif"
-      alt="Parisa Azimi - Neurosurgeon and Spine Surgeon"
-      class="profile-photo"
-    >
+    <img src="1788245009807.jfif"
+         alt="Parisa Azimi"
+         class="profile-photo">
 
   </div>
-
 </div>
 
-
-<!-- ABOUT ME -->
-
 <section id="about">
-
   <div class="container">
-
-    <h2 class="section-title">About Me</h2>
+    <h2 class="section-title"
+        data-en="About Me"
+        data-fa="درباره من">About Me</h2>
 
     <div class="intro">
-
-      <p>
-        I am a neurosurgeon and spine surgeon with advanced
-        training in spine surgery and a PhD in Neuroscience.
-        I serve as a faculty member at Alborz University
-        of Medical Sciences.
+      <p data-en="I am a neurosurgeon and spine surgeon with advanced training in spine surgery and a PhD in Neuroscience. I serve as a faculty member at Alborz University of Medical Sciences."
+         data-fa="من جراح مغز و اعصاب و جراح ستون فقرات هستم و دوره تکمیلی جراحی ستون فقرات را گذرانده‌ام. همچنین دارای دکتری تخصصی علوم اعصاب هستم و به‌عنوان عضو هیئت علمی در دانشگاه علوم پزشکی البرز فعالیت می‌کنم.">
+        I am a neurosurgeon and spine surgeon with advanced training in spine surgery and a PhD in Neuroscience. I serve as a faculty member at Alborz University of Medical Sciences.
       </p>
 
-      <p>
-        My academic interests focus on the intersection
-        of clinical neurosurgery, neuroscience,
-        translational research, and emerging computational
-        technologies in medicine.
+      <p data-en="My academic interests focus on the intersection of clinical neurosurgery, neuroscience, translational research, and emerging computational technologies in medicine."
+         data-fa="علایق دانشگاهی و پژوهشی من بر پیوند جراحی بالینی مغز و اعصاب، علوم اعصاب، پژوهش‌های انتقالی و فناوری‌های نوین محاسباتی در پزشکی متمرکز است.">
+        My academic interests focus on the intersection of clinical neurosurgery, neuroscience, translational research, and emerging computational technologies in medicine.
       </p>
 
-      <p>
-        My goal is to contribute to improved patient care
-        through clinical research, interdisciplinary
-        collaboration, and scientific innovation.
+      <p data-en="My goal is to contribute to improved patient care through clinical research, interdisciplinary collaboration, and scientific innovation."
+         data-fa="هدف من کمک به ارتقای مراقبت از بیماران از طریق پژوهش‌های بالینی، همکاری‌های بین‌رشته‌ای و نوآوری علمی است.">
+        My goal is to contribute to improved patient care through clinical research, interdisciplinary collaboration, and scientific innovation.
       </p>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- CLINICAL EXPERTISE -->
-
 <section id="clinical">
-
   <div class="container">
-
-    <h2 class="section-title">
+    <h2 class="section-title"
+        data-en="Clinical & Academic Expertise"
+        data-fa="حوزه‌های تخصصی بالینی و دانشگاهی">
       Clinical & Academic Expertise
     </h2>
 
     <div class="grid">
-
       <div class="card">
-        <h3>Neurosurgery</h3>
-        <p>
-          Clinical neurosurgery and management of neurological
-          and neurosurgical disorders.
+        <h3 data-en="Neurosurgery" data-fa="جراحی مغز و اعصاب">Neurosurgery</h3>
+        <p data-en="Clinical neurosurgery and management of neurological and neurosurgical disorders."
+           data-fa="فعالیت‌های بالینی در جراحی مغز و اعصاب و تشخیص و درمان بیماری‌های عصبی و جراحی اعصاب.">
+          Clinical neurosurgery and management of neurological and neurosurgical disorders.
         </p>
       </div>
 
       <div class="card">
-        <h3>Spine Surgery</h3>
-        <p>
-          Spinal disorders, degenerative spine conditions,
-          and surgical treatment of spinal diseases.
+        <h3 data-en="Spine Surgery" data-fa="جراحی ستون فقرات">Spine Surgery</h3>
+        <p data-en="Spinal disorders, degenerative spine conditions, and surgical treatment of spinal diseases."
+           data-fa="بیماری‌های ستون فقرات، اختلالات دژنراتیو و درمان جراحی بیماری‌های ستون فقرات.">
+          Spinal disorders, degenerative spine conditions, and surgical treatment of spinal diseases.
         </p>
       </div>
 
       <div class="card">
-        <h3>Academic Medicine</h3>
-        <p>
-          Medical education, clinical research,
-          academic development, and scientific collaboration.
+        <h3 data-en="Academic Medicine" data-fa="پزشکی دانشگاهی">Academic Medicine</h3>
+        <p data-en="Medical education, clinical research, academic development, and scientific collaboration."
+           data-fa="آموزش پزشکی، پژوهش‌های بالینی، توسعه فعالیت‌های دانشگاهی و همکاری‌های علمی.">
+          Medical education, clinical research, academic development, and scientific collaboration.
         </p>
       </div>
-
     </div>
-
   </div>
-
 </section>
-
-
-<!-- RESEARCH INTERESTS -->
 
 <section id="research">
-
   <div class="container">
-
-    <h2 class="section-title">
-      Research Interests
-    </h2>
+    <h2 class="section-title"
+        data-en="Research Interests"
+        data-fa="حوزه‌های پژوهشی">Research Interests</h2>
 
     <div class="grid">
-
       <div class="card">
-        <h3>Neuroscience</h3>
-        <p>
-          Translational neuroscience and molecular
-          mechanisms of neurological disorders.
+        <h3 data-en="Neuroscience" data-fa="علوم اعصاب">Neuroscience</h3>
+        <p data-en="Translational neuroscience and molecular mechanisms of neurological disorders."
+           data-fa="علوم اعصاب انتقالی و بررسی سازوکارهای مولکولی بیماری‌های عصبی.">
+          Translational neuroscience and molecular mechanisms of neurological disorders.
         </p>
       </div>
 
       <div class="card">
-        <h3>Amyotrophic Lateral Sclerosis</h3>
-        <p>
-          Gene-network analysis, transcriptomics,
-          cellular heterogeneity, and computational
-          approaches in ALS research.
+        <h3 data-en="Amyotrophic Lateral Sclerosis"
+            data-fa="اسکلروز جانبی آمیوتروفیک (ALS)">
+          Amyotrophic Lateral Sclerosis
+        </h3>
+        <p data-en="Gene-network analysis, transcriptomics, cellular heterogeneity, and computational approaches in ALS research."
+           data-fa="تحلیل شبکه‌های ژنی، ترنسکریپتومیکس، ناهمگنی سلولی و روش‌های محاسباتی در پژوهش‌های ALS.">
+          Gene-network analysis, transcriptomics, cellular heterogeneity, and computational approaches in ALS research.
         </p>
       </div>
 
       <div class="card">
-        <h3>Artificial Intelligence in Medicine</h3>
-        <p>
-          Machine learning, explainable AI,
-          and computational methods for clinical
-          and biomedical research.
+        <h3 data-en="Artificial Intelligence in Medicine"
+            data-fa="هوش مصنوعی در پزشکی">
+          Artificial Intelligence in Medicine
+        </h3>
+        <p data-en="Machine learning, explainable AI, and computational methods for clinical and biomedical research."
+           data-fa="یادگیری ماشین، هوش مصنوعی توضیح‌پذیر و روش‌های محاسباتی در پژوهش‌های بالینی و زیست‌پزشکی.">
+          Machine learning, explainable AI, and computational methods for clinical and biomedical research.
         </p>
       </div>
 
       <div class="card">
-        <h3>Gamma Knife Radiosurgery</h3>
-        <p>
-          Radiosurgical treatment planning,
-          normal-brain dosimetry, and optimization strategies.
+        <h3 data-en="Gamma Knife Radiosurgery"
+            data-fa="رادیوجراحی گامانایف">
+          Gamma Knife Radiosurgery
+        </h3>
+        <p data-en="Radiosurgical treatment planning, normal-brain dosimetry, and optimization strategies."
+           data-fa="طراحی درمان رادیوجراحی، دوزیمتری بافت طبیعی مغز و راهبردهای بهینه‌سازی درمان.">
+          Radiosurgical treatment planning, normal-brain dosimetry, and optimization strategies.
         </p>
       </div>
 
       <div class="card">
-        <h3>Spinal Research</h3>
-        <p>
-          Clinical outcomes, spinal imaging,
-          surgical techniques, and evidence-based spine care.
+        <h3 data-en="Spinal Research" data-fa="پژوهش‌های ستون فقرات">Spinal Research</h3>
+        <p data-en="Clinical outcomes, spinal imaging, surgical techniques, and evidence-based spine care."
+           data-fa="پیامدهای بالینی، تصویربرداری ستون فقرات، تکنیک‌های جراحی و مراقبت مبتنی بر شواهد.">
+          Clinical outcomes, spinal imaging, surgical techniques, and evidence-based spine care.
         </p>
       </div>
 
       <div class="card">
-        <h3>Clinical Research</h3>
-        <p>
-          Systematic reviews, clinical evidence synthesis,
-          and multidisciplinary research projects.
+        <h3 data-en="Clinical Research" data-fa="پژوهش‌های بالینی">Clinical Research</h3>
+        <p data-en="Systematic reviews, clinical evidence synthesis, and multidisciplinary research projects."
+           data-fa="مرورهای نظام‌مند، سنتز شواهد بالینی و طرح‌های پژوهشی چندرشته‌ای.">
+          Systematic reviews, clinical evidence synthesis, and multidisciplinary research projects.
         </p>
       </div>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- PUBLICATIONS -->
-
 <section id="publications">
-
   <div class="container">
+    <h2 class="section-title"
+        data-en="Scientific Publications"
+        data-fa="انتشارات علمی">Scientific Publications</h2>
 
-    <h2 class="section-title">
-      Scientific Publications
-    </h2>
-
-    <p>
-      My scientific publications and citation record
-      can be accessed through the following academic profiles.
+    <p data-en="My scientific publications and citation record can be accessed through the following academic profiles."
+       data-fa="فهرست مقالات علمی و اطلاعات استنادی من از طریق پروفایل‌های دانشگاهی زیر در دسترس است.">
+      My scientific publications and citation record can be accessed through the following academic profiles.
     </p>
 
     <div class="grid">
-
       <div class="card">
-
         <h3>Google Scholar</h3>
-
-        <p>
-          Scientific publications, citations,
-          and research impact.
+        <p data-en="Scientific publications, citations, and research impact."
+           data-fa="مقالات علمی، استنادات و شاخص‌های تأثیر پژوهشی.">
+          Scientific publications, citations, and research impact.
         </p>
-
-        <a
-          href="https://scholar.google.com/citations?user=GzNC4sIAAAAJ&hl=en"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a href="https://scholar.google.com/citations?user=GzNC4sIAAAAJ&amp;hl=en"
+           target="_blank" rel="noopener noreferrer"
+           data-en="View Google Scholar →"
+           data-fa="مشاهده پروفایل گوگل اسکالر ←">
           View Google Scholar →
         </a>
-
       </div>
 
       <div class="card">
-
         <h3>iSID Research Profile</h3>
-
-        <p>
+        <p data-en="Academic profile and research activities."
+           data-fa="پروفایل دانشگاهی و فعالیت‌های پژوهشی.">
           Academic profile and research activities.
         </p>
-
-        <a
-          href="https://isid.research.ac.ir/Parisa_Azimi"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a href="https://isid.research.ac.ir/Parisa_Azimi"
+           target="_blank" rel="noopener noreferrer"
+           data-en="View iSID Profile →"
+           data-fa="مشاهده پروفایل آی‌اس‌آی‌دی ←">
           View iSID Profile →
         </a>
-
       </div>
-
     </div>
-
   </div>
-
 </section>
-
-
-<!-- ACADEMIC AFFILIATIONS -->
 
 <section id="affiliations">
-
   <div class="container">
-
-    <h2 class="section-title">
-      Academic Affiliations
-    </h2>
+    <h2 class="section-title"
+        data-en="Academic Affiliations"
+        data-fa="وابستگی‌های دانشگاهی">Academic Affiliations</h2>
 
     <div class="card">
+      <h3 data-en="Alborz University of Medical Sciences"
+          data-fa="دانشگاه علوم پزشکی البرز">
+        Alborz University of Medical Sciences
+      </h3>
 
-      <h3>Alborz University of Medical Sciences</h3>
+      <p data-en="Faculty Member" data-fa="عضو هیئت علمی">Faculty Member</p>
 
-      <p>
-        Faculty Member
-      </p>
+      <h3 data-en="Neuroscience Research Center"
+          data-fa="مرکز تحقیقات علوم اعصاب">
+        Neuroscience Research Center
+      </h3>
 
-      <h3>Neuroscience Research Center</h3>
-
-      <p>
+      <p data-en="Shahid Beheshti University of Medical Sciences"
+         data-fa="دانشگاه علوم پزشکی شهید بهشتی">
         Shahid Beheshti University of Medical Sciences
       </p>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- CONTACT -->
-
 <section id="contact" class="contact">
-
   <div class="container">
-
-    <h2>
+    <h2 data-en="Academic Collaboration & Contact"
+        data-fa="همکاری‌های علمی و ارتباط">
       Academic Collaboration & Contact
     </h2>
 
-    <p>
-      I welcome academic communication and research
-      collaborations in neurosurgery, spine surgery,
-      neuroscience, and biomedical research.
+    <p data-en="I welcome academic communication and research collaborations in neurosurgery, spine surgery, neuroscience, and biomedical research."
+       data-fa="از ارتباطات دانشگاهی و همکاری‌های پژوهشی در زمینه جراحی مغز و اعصاب، جراحی ستون فقرات، علوم اعصاب و پژوهش‌های زیست‌پزشکی استقبال می‌کنم.">
+      I welcome academic communication and research collaborations in neurosurgery, spine surgery, neuroscience, and biomedical research.
     </p>
 
     <p>
-
-      <a
-        href="https://scholar.google.com/citations?user=GzNC4sIAAAAJ&hl=en"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Google Scholar
-      </a>
-
+      <a href="https://scholar.google.com/citations?user=GzNC4sIAAAAJ&amp;hl=en"
+         target="_blank" rel="noopener noreferrer">Google Scholar</a>
       &nbsp; | &nbsp;
-
-      <a
-        href="https://isid.research.ac.ir/Parisa_Azimi"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        iSID
-      </a>
-
+      <a href="https://isid.research.ac.ir/Parisa_Azimi"
+         target="_blank" rel="noopener noreferrer">iSID</a>
     </p>
-
   </div>
-
 </section>
 
-
-<!-- FOOTER -->
-
 <footer>
-
-  © 2026 Parisa Azimi. All rights reserved.
-
+  <span data-en="© 2026 Parisa Azimi. All rights reserved."
+        data-fa="© ۲۰۲۶ پریسا عظیمی. تمامی حقوق محفوظ است.">
+    © 2026 Parisa Azimi. All rights reserved.
+  </span>
   <br>
-
-  Academic & Clinical Profile
-
+  <span data-en="Academic & Clinical Profile"
+        data-fa="پروفایل دانشگاهی و بالینی">
+    Academic & Clinical Profile
+  </span>
 </footer>
+
+<script>
+(function () {
+  const toggle = document.getElementById("languageToggle");
+  const translatable = document.querySelectorAll("[data-en][data-fa]");
+
+  function setLanguage(language) {
+    const isPersian = language === "fa";
+
+    document.documentElement.lang = isPersian ? "fa" : "en";
+    document.documentElement.dir = isPersian ? "rtl" : "ltr";
+
+    translatable.forEach(function (element) {
+      element.textContent = element.getAttribute(
+        isPersian ? "data-fa" : "data-en"
+      );
+    });
+
+    toggle.textContent = isPersian ? "English" : "فارسی";
+    toggle.setAttribute(
+      "aria-label",
+      isPersian ? "Switch to English" : "تغییر زبان به فارسی"
+    );
+
+    localStorage.setItem("preferredLanguage", language);
+  }
+
+  toggle.addEventListener("click", function () {
+    const current = document.documentElement.lang;
+    setLanguage(current === "fa" ? "en" : "fa");
+  });
+
+  const savedLanguage = localStorage.getItem("preferredLanguage");
+  setLanguage(savedLanguage === "fa" ? "fa" : "en");
+})();
+</script>
 
 </body>
 </html>
