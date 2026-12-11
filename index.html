@@ -1,268 +1,653 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Official academic website of Parisa Azimi, Neurosurgeon, Spine Surgeon and Neuroscience Researcher.">
-<title>Parisa Azimi | Neurosurgeon & Researcher</title>
+
+<meta name="description" content="Academic and clinical profile of Parisa Azimi, MD, PhD, Neurosurgeon, Spine Surgeon and Neuroscience Researcher.">
+
+<meta name="author" content="Parisa Azimi">
+
+<title>Parisa Azimi, MD, PhD | Neurosurgeon & Spine Surgeon</title>
+
 <style>
 :root {
-  --navy:#10243e;
-  --blue:#2875a8;
-  --light:#f3f7fb;
-  --text:#26364a;
-  --muted:#68788b;
+  --navy: #10243e;
+  --blue: #2875a8;
+  --light: #f3f7fb;
+  --text: #26364a;
+  --muted: #68788b;
+  --white: #ffffff;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
-  color:var(--text);
-  line-height:1.7;
-  background:white;
+
+* {
+  box-sizing: border-box;
 }
-header{
-  background:var(--navy);
-  color:white;
-  padding:18px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:15px;
+
+html {
+  scroll-behavior: smooth;
 }
-.logo{font-size:21px;font-weight:bold}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{color:#e5edf5;text-decoration:none;font-size:14px}
-nav a:hover{color:#79c5ed}
-.hero{
-  background:linear-gradient(120deg,#10243e,#245779);
-  color:white;
-  padding:95px 9%;
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: white;
 }
-.hero-content{max-width:850px}
-.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.15;margin:0 0 15px}
-.hero h2{font-size:23px;font-weight:400;color:#c5e4f4}
-.hero p{font-size:17px;max-width:720px;color:#e4edf5}
-.button{
-  display:inline-block;
-  margin:15px 10px 0 0;
-  padding:11px 22px;
-  border-radius:5px;
-  background:#fff;
-  color:var(--navy);
-  text-decoration:none;
-  font-weight:bold;
+
+/* HEADER */
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
 }
-.button.outline{background:transparent;color:white;border:1px solid white}
-section{padding:65px 9%}
-section:nth-child(even){background:var(--light)}
-.container{max-width:1100px;margin:auto}
-.section-title{color:var(--navy);font-size:30px;margin:0 0 25px}
-.intro{max-width:850px}
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-  gap:20px;
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
 }
-.card{
-  background:white;
-  border:1px solid #e1e8ef;
-  padding:24px;
-  border-radius:9px;
-  box-shadow:0 5px 18px rgba(20,40,65,.04);
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
 }
-.card h3{color:var(--blue);margin-top:0}
-.card p{color:var(--muted);font-size:15px}
-.tag{
-  display:inline-block;
-  background:#e7f1f8;
-  color:#245779;
-  padding:5px 11px;
-  border-radius:20px;
-  font-size:13px;
-  margin:4px;
+
+nav a {
+  color: #e5edf5;
+  text-decoration: none;
+  font-size: 14px;
 }
-ul{padding-left:22px}
-li{margin-bottom:9px}
-a{color:var(--blue)}
-.contact{
-  background:var(--navy);
-  color:white;
-  text-align:center;
+
+nav a:hover {
+  color: #79c5ed;
 }
-.contact h2{color:white}
-.contact a{color:#a9dcf5}
-footer{
-  text-align:center;
-  padding:22px;
-  background:#0a192b;
-  color:#b9c8d8;
-  font-size:13px;
+
+/* HERO SECTION */
+
+.hero {
+  background: linear-gradient(120deg, #10243e, #245779);
+  color: white;
+  padding: 75px 9%;
 }
-@media(max-width:600px){
- header{padding:18px 5%}
- nav{gap:12px}
- section{padding:48px 6%}
- .hero{padding:65px 7%}
+
+.hero-content {
+  max-width: 1150px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
 }
+
+.hero-text {
+  flex: 1;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 58px);
+  line-height: 1.15;
+  margin: 0 0 15px;
+}
+
+.hero h2 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #c5e4f4;
+}
+
+.hero p {
+  font-size: 17px;
+  max-width: 700px;
+  color: #e4edf5;
+}
+
+.profile-photo {
+  width: 300px;
+  height: 340px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 18px;
+  border: 4px solid rgba(255,255,255,.8);
+  box-shadow: 0 12px 30px rgba(0,0,0,.25);
+  flex-shrink: 0;
+}
+
+.button {
+  display: inline-block;
+  margin: 15px 10px 0 0;
+  padding: 11px 22px;
+  border-radius: 5px;
+  background: white;
+  color: var(--navy);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.button.outline {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+.button:hover {
+  opacity: .85;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 65px 9%;
+}
+
+section:nth-of-type(even) {
+  background: var(--light);
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section-title {
+  color: var(--navy);
+  font-size: 30px;
+  margin: 0 0 25px;
+}
+
+.intro {
+  max-width: 900px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e1e8ef;
+  padding: 24px;
+  border-radius: 9px;
+  box-shadow: 0 5px 18px rgba(20,40,65,.04);
+  transition: transform .2s, box-shadow .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 25px rgba(20,40,65,.09);
+}
+
+.card h3 {
+  color: var(--blue);
+  margin-top: 0;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+a {
+  color: var(--blue);
+}
+
+/* CONTACT */
+
+.contact {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  color: white;
+}
+
+.contact p {
+  color: #e4edf5;
+}
+
+.contact a {
+  color: #a9dcf5;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 22px;
+  background: #0a192b;
+  color: #b9c8d8;
+  font-size: 13px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 700px) {
+
+  header {
+    padding: 18px 5%;
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 13px;
+  }
+
+  .hero {
+    padding: 55px 7%;
+  }
+
+  .hero-content {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .hero-text {
+    width: 100%;
+  }
+
+  .hero p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .profile-photo {
+    width: 230px;
+    height: 260px;
+  }
+
+  section {
+    padding: 48px 6%;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+}
+
 </style>
 </head>
+
 <body>
 
+<!-- NAVIGATION -->
+
 <header>
-  <div class="logo">Parisa Azimi, MD, PhD</div>
+
+  <div class="logo">
+    Parisa Azimi, MD, PhD
+  </div>
+
   <nav>
     <a href="#about">About</a>
     <a href="#clinical">Clinical</a>
     <a href="#research">Research</a>
     <a href="#publications">Publications</a>
+    <a href="#affiliations">Academic</a>
     <a href="#contact">Contact</a>
   </nav>
+
 </header>
 
+
+<!-- HERO / MAIN PROFILE -->
+
 <div class="hero">
+
   <div class="hero-content">
-    <p>ACADEMIC & CLINICAL PROFILE</p>
-    <h1>Parisa Azimi</h1>
-    <h2>Neurosurgeon | Spine Surgeon | Neuroscience Researcher</h2>
-    <p>
-      Faculty Member, Alborz University of Medical Sciences.
-      Dedicated to advancing neurosurgery, spinal disorders,
-      neuroscience research, and evidence-based clinical practice.
-    </p>
-    <a class="button" href="#about">Explore My Profile</a>
-    <a class="button outline" href="#research">Research Interests</a>
+
+    <div class="hero-text">
+
+      <p>ACADEMIC & CLINICAL PROFILE</p>
+
+      <h1>Parisa Azimi</h1>
+
+      <h2>
+        Neurosurgeon | Spine Surgeon |
+        Neuroscience Researcher
+      </h2>
+
+      <p>
+        Faculty Member, Alborz University of Medical Sciences.
+        Dedicated to advancing neurosurgery, spinal disorders,
+        neuroscience research, and evidence-based clinical practice.
+      </p>
+
+      <a class="button" href="#about">
+        Explore My Profile
+      </a>
+
+      <a class="button outline" href="#research">
+        Research Interests
+      </a>
+
+    </div>
+
+    <img
+      src="1788245009807.jfif"
+      alt="Parisa Azimi - Neurosurgeon and Spine Surgeon"
+      class="profile-photo"
+    >
+
   </div>
+
 </div>
 
+
+<!-- ABOUT ME -->
+
 <section id="about">
- <div class="container">
-  <h2 class="section-title">About Me</h2>
-  <div class="intro">
-   <p>
-    I am a neurosurgeon and spine surgeon with advanced training
-    in spine surgery and a PhD in Neuroscience. I serve as a
-    faculty member at Alborz University of Medical Sciences.
-   </p>
-   <p>
-    My academic interests focus on the intersection of clinical
-    neurosurgery, neuroscience, translational research, and
-    emerging computational technologies in medicine.
-   </p>
-   <p>
-    My goal is to contribute to improved patient care through
-    clinical research, interdisciplinary collaboration, and
-    scientific innovation.
-   </p>
+
+  <div class="container">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="intro">
+
+      <p>
+        I am a neurosurgeon and spine surgeon with advanced
+        training in spine surgery and a PhD in Neuroscience.
+        I serve as a faculty member at Alborz University
+        of Medical Sciences.
+      </p>
+
+      <p>
+        My academic interests focus on the intersection
+        of clinical neurosurgery, neuroscience,
+        translational research, and emerging computational
+        technologies in medicine.
+      </p>
+
+      <p>
+        My goal is to contribute to improved patient care
+        through clinical research, interdisciplinary
+        collaboration, and scientific innovation.
+      </p>
+
+    </div>
+
   </div>
- </div>
+
 </section>
+
+
+<!-- CLINICAL EXPERTISE -->
 
 <section id="clinical">
- <div class="container">
-  <h2 class="section-title">Clinical & Academic Expertise</h2>
-  <div class="grid">
-   <div class="card">
-    <h3>Neurosurgery</h3>
-    <p>Clinical neurosurgery and management of neurological and neurosurgical disorders.</p>
-   </div>
-   <div class="card">
-    <h3>Spine Surgery</h3>
-    <p>Spinal disorders, degenerative spine conditions, and surgical treatment of spinal diseases.</p>
-   </div>
-   <div class="card">
-    <h3>Academic Medicine</h3>
-    <p>Medical education, clinical research, academic development, and scientific collaboration.</p>
-   </div>
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Clinical & Academic Expertise
+    </h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Neurosurgery</h3>
+        <p>
+          Clinical neurosurgery and management of neurological
+          and neurosurgical disorders.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Spine Surgery</h3>
+        <p>
+          Spinal disorders, degenerative spine conditions,
+          and surgical treatment of spinal diseases.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Academic Medicine</h3>
+        <p>
+          Medical education, clinical research,
+          academic development, and scientific collaboration.
+        </p>
+      </div>
+
+    </div>
+
   </div>
- </div>
+
 </section>
+
+
+<!-- RESEARCH INTERESTS -->
 
 <section id="research">
- <div class="container">
-  <h2 class="section-title">Research Interests</h2>
-  <div class="grid">
-   <div class="card">
-    <h3>Neuroscience</h3>
-    <p>Translational neuroscience and molecular mechanisms of neurological disorders.</p>
-   </div>
-   <div class="card">
-    <h3>Amyotrophic Lateral Sclerosis</h3>
-    <p>Gene-network analysis, transcriptomics, cellular heterogeneity, and computational approaches in ALS research.</p>
-   </div>
-   <div class="card">
-    <h3>Artificial Intelligence in Medicine</h3>
-    <p>Machine learning, explainable AI, and computational methods for clinical and biomedical research.</p>
-   </div>
-   <div class="card">
-    <h3>Gamma Knife Radiosurgery</h3>
-    <p>Radiosurgical treatment planning, normal-brain dosimetry, and optimization strategies.</p>
-   </div>
-   <div class="card">
-    <h3>Spinal Research</h3>
-    <p>Clinical outcomes, spinal imaging, surgical techniques, and evidence-based spine care.</p>
-   </div>
-   <div class="card">
-    <h3>Clinical Research</h3>
-    <p>Systematic reviews, clinical evidence synthesis, and multidisciplinary research projects.</p>
-   </div>
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Research Interests
+    </h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Neuroscience</h3>
+        <p>
+          Translational neuroscience and molecular
+          mechanisms of neurological disorders.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Amyotrophic Lateral Sclerosis</h3>
+        <p>
+          Gene-network analysis, transcriptomics,
+          cellular heterogeneity, and computational
+          approaches in ALS research.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Artificial Intelligence in Medicine</h3>
+        <p>
+          Machine learning, explainable AI,
+          and computational methods for clinical
+          and biomedical research.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Gamma Knife Radiosurgery</h3>
+        <p>
+          Radiosurgical treatment planning,
+          normal-brain dosimetry, and optimization strategies.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Spinal Research</h3>
+        <p>
+          Clinical outcomes, spinal imaging,
+          surgical techniques, and evidence-based spine care.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Clinical Research</h3>
+        <p>
+          Systematic reviews, clinical evidence synthesis,
+          and multidisciplinary research projects.
+        </p>
+      </div>
+
+    </div>
+
   </div>
- </div>
+
 </section>
+
+
+<!-- PUBLICATIONS -->
 
 <section id="publications">
- <div class="container">
-  <h2 class="section-title">Scientific Publications</h2>
-  <p>
-   My scientific publications and citation record can be accessed
-   through the following academic profiles.
-  </p>
-  <div class="grid">
-   <div class="card">
-    <h3>Google Scholar</h3>
-    <p>Scientific publications, citations, and research impact.</p>
-    <a href="https://scholar.google.com/citations?user=GzNC4sIAAAAJ&hl=en" target="_blank">View Google Scholar →</a>
-   </div>
-   <div class="card">
-    <h3>iSID Research Profile</h3>
-    <p>Academic profile and research activities.</p>
-    <a href="https://isid.research.ac.ir/Parisa_Azimi" target="_blank">View iSID Profile →</a>
-   </div>
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Scientific Publications
+    </h2>
+
+    <p>
+      My scientific publications and citation record
+      can be accessed through the following academic profiles.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3>Google Scholar</h3>
+
+        <p>
+          Scientific publications, citations,
+          and research impact.
+        </p>
+
+        <a
+          href="https://scholar.google.com/citations?user=GzNC4sIAAAAJ&hl=en"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Google Scholar →
+        </a>
+
+      </div>
+
+      <div class="card">
+
+        <h3>iSID Research Profile</h3>
+
+        <p>
+          Academic profile and research activities.
+        </p>
+
+        <a
+          href="https://isid.research.ac.ir/Parisa_Azimi"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View iSID Profile →
+        </a>
+
+      </div>
+
+    </div>
+
   </div>
- </div>
+
 </section>
+
+
+<!-- ACADEMIC AFFILIATIONS -->
 
 <section id="affiliations">
- <div class="container">
-  <h2 class="section-title">Academic Affiliations</h2>
-  <div class="card">
-   <h3>Alborz University of Medical Sciences</h3>
-   <p>Faculty Member</p>
-   <h3>Neuroscience Research Center</h3>
-   <p>Shahid Beheshti University of Medical Sciences</p>
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Academic Affiliations
+    </h2>
+
+    <div class="card">
+
+      <h3>Alborz University of Medical Sciences</h3>
+
+      <p>
+        Faculty Member
+      </p>
+
+      <h3>Neuroscience Research Center</h3>
+
+      <p>
+        Shahid Beheshti University of Medical Sciences
+      </p>
+
+    </div>
+
   </div>
- </div>
+
 </section>
+
+
+<!-- CONTACT -->
 
 <section id="contact" class="contact">
- <div class="container">
-  <h2>Academic Collaboration & Contact</h2>
-  <p>
-   I welcome academic communication and research collaborations
-   in neurosurgery, spine surgery, neuroscience, and biomedical research.
-  </p>
-  <p>
-   <a href="https://scholar.google.com/citations?user=GzNC4sIAAAAJ&hl=en" target="_blank">Google Scholar</a>
-   &nbsp; | &nbsp;
-   <a href="https://isid.research.ac.ir/Parisa_Azimi" target="_blank">iSID</a>
-  </p>
- </div>
+
+  <div class="container">
+
+    <h2>
+      Academic Collaboration & Contact
+    </h2>
+
+    <p>
+      I welcome academic communication and research
+      collaborations in neurosurgery, spine surgery,
+      neuroscience, and biomedical research.
+    </p>
+
+    <p>
+
+      <a
+        href="https://scholar.google.com/citations?user=GzNC4sIAAAAJ&hl=en"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Google Scholar
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a
+        href="https://isid.research.ac.ir/Parisa_Azimi"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        iSID
+      </a>
+
+    </p>
+
+  </div>
+
 </section>
 
+
+<!-- FOOTER -->
+
 <footer>
- © 2026 Parisa Azimi. All rights reserved.
+
+  © 2026 Parisa Azimi. All rights reserved.
+
+  <br>
+
+  Academic & Clinical Profile
+
 </footer>
 
 </body>
