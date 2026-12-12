@@ -185,6 +185,38 @@
       border: 1px solid white;
     }
 
+    /* Professional statistics */
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+      margin: 25px 0;
+      max-width: 520px;
+    }
+
+    .stat-box {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 9px;
+      padding: 17px 12px;
+      text-align: center;
+    }
+
+    .stat-number {
+      display: block;
+      font-size: 32px;
+      font-weight: bold;
+      color: #8ddbd4;
+      line-height: 1.4;
+    }
+
+    .stat-label {
+      display: block;
+      font-size: 13px;
+      color: white;
+    }
+
     section {
       padding: 65px 0;
       scroll-margin-top: 85px;
@@ -263,6 +295,8 @@
       font-size: 14px;
       margin-bottom: 10px;
     }
+
+    /* Public healthcare and patient support */
 
     .public-service {
       background: linear-gradient(135deg, #eaf5f5, #f3f8fb);
@@ -381,6 +415,30 @@
       margin: auto;
     }
 
+    /* Patient feedback */
+
+    .feedback-box {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      box-shadow: 0 4px 15px rgba(16,36,58,0.04);
+      text-align: center;
+    }
+
+    .feedback-box h3 {
+      color: var(--blue);
+      margin-bottom: 12px;
+    }
+
+    .feedback-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 18px;
+    }
+
     footer {
       background: var(--navy);
       color: white;
@@ -391,10 +449,6 @@
 
     footer a {
       color: #8ddbd4;
-    }
-
-    .hidden {
-      display: none !important;
     }
 
     @media (max-width: 850px) {
@@ -419,6 +473,11 @@
       }
 
       .hero p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .stats-grid {
         margin-left: auto;
         margin-right: auto;
       }
@@ -447,6 +506,14 @@
       .section-title {
         font-size: 25px;
       }
+
+      .stats-grid {
+        gap: 10px;
+      }
+
+      .stat-number {
+        font-size: 27px;
+      }
     }
   </style>
 </head>
@@ -455,6 +522,7 @@
 
 <header>
   <div class="container nav">
+
     <div class="brand">Dr. Parisa Azimi</div>
 
     <nav class="nav-links">
@@ -463,19 +531,24 @@
       <a href="#research" data-en="Research" data-fa="پژوهش">Research</a>
       <a href="#publications" data-en="Publications" data-fa="مقالات">Publications</a>
       <a href="#clinics" data-en="Clinics" data-fa="مراکز کلینیکی">Clinics</a>
+      <a href="#patient-feedback" data-en="Patient Feedback" data-fa="نظرات بیماران">Patient Feedback</a>
       <a href="#contact" data-en="Contact" data-fa="تماس">Contact</a>
+
       <button class="language-button" onclick="toggleLanguage()">فارسی</button>
     </nav>
+
   </div>
 </header>
 
 <main>
 
   <!-- HERO -->
+
   <section class="hero" style="padding-top:75px;">
     <div class="container hero-content">
 
       <div>
+
         <h1 data-en="Dr. Parisa Azimi"
             data-fa="دکتر پریسا عظیمی">
           Dr. Parisa Azimi
@@ -491,6 +564,30 @@
           Faculty member of Alborz University of Medical Sciences, with clinical and academic interests in neurosurgery, advanced spine surgery, and neuroscience research.
         </p>
 
+        <!-- Professional statistics -->
+
+        <div class="stats-grid">
+
+          <div class="stat-box">
+            <span class="stat-number">100+</span>
+            <span class="stat-label"
+                  data-en="Scientific Publications"
+                  data-fa="مقاله علمی منتشرشده">
+              Scientific Publications
+            </span>
+          </div>
+
+          <div class="stat-box">
+            <span class="stat-number">2000+</span>
+            <span class="stat-label"
+                  data-en="Successful Surgical Procedures"
+                  data-fa="عمل جراحی موفق">
+              Successful Surgical Procedures
+            </span>
+          </div>
+
+        </div>
+
         <a href="#clinics" class="button"
            data-en="Clinic Appointments"
            data-fa="نوبت‌دهی کلینیک">
@@ -502,6 +599,7 @@
            data-fa="خدمات درمانی">
           Clinical Services
         </a>
+
       </div>
 
       <div>
@@ -513,7 +611,9 @@
     </div>
   </section>
 
+
   <!-- ABOUT -->
+
   <section id="about">
     <div class="container">
 
@@ -532,6 +632,7 @@
       <div class="about-grid">
 
         <div class="about-box">
+
           <h3 data-en="Professional Profile"
               data-fa="معرفی حرفه‌ای">
             Professional Profile
@@ -541,15 +642,18 @@
              data-fa="دکتر پریسا عظیمی متخصص جراحی مغز و اعصاب و جراح ستون فقرات و عضو هیئت علمی دانشگاه علوم پزشکی البرز هستند. حوزه‌های فعالیت بالینی ایشان شامل بیماری‌های پیچیده ستون فقرات، بازسازی ستون فقرات، بیماری‌های دژنراتیو، تومورهای ستون فقرات و بیماری‌های جراحی مغز و اعصاب است.">
             Dr. Parisa Azimi is a neurosurgeon and spine surgeon, and a faculty member of Alborz University of Medical Sciences. Her clinical interests include complex spinal disorders, spinal reconstruction, degenerative spine disease, spinal tumors and neurosurgical conditions.
           </p>
+
         </div>
 
         <div class="info-box">
+
           <h3 data-en="Education & Training"
               data-fa="تحصیلات و دوره‌های تخصصی">
             Education & Training
           </h3>
 
           <ul>
+
             <li data-en="Doctor of Medicine (MD), Jundi-Shapur University"
                 data-fa="دکترای پزشکی، دانشگاه جندی‌شاپور">
               Doctor of Medicine (MD), Jundi-Shapur University
@@ -574,14 +678,18 @@
                 data-fa="دکتری علوم اعصاب">
               PhD in Neuroscience
             </li>
+
           </ul>
+
         </div>
 
       </div>
     </div>
   </section>
 
+
   <!-- CLINICAL SERVICES -->
+
   <section id="services">
     <div class="container">
 
@@ -600,204 +708,134 @@
       <div class="services-grid">
 
         <div class="service-card">
+
           <h3 data-en="Spinal Deformity & Reconstruction"
               data-fa="دفورمیتی و بازسازی ستون فقرات">
             Spinal Deformity & Reconstruction
           </h3>
 
           <ul>
-            <li data-en="Scoliosis correction"
-                data-fa="اصلاح اسکولیوز">
-              Scoliosis correction
-            </li>
-            <li data-en="Kyphosis correction"
-                data-fa="اصلاح کیفوز">
-              Kyphosis correction
-            </li>
-            <li data-en="Complex spinal deformities"
-                data-fa="دفورمیتی‌های پیچیده ستون فقرات">
-              Complex spinal deformities
-            </li>
-            <li data-en="Spinal reconstruction and fusion"
-                data-fa="بازسازی و فیوژن ستون فقرات">
-              Spinal reconstruction and fusion
-            </li>
+            <li data-en="Scoliosis correction" data-fa="اصلاح اسکولیوز">Scoliosis correction</li>
+            <li data-en="Kyphosis correction" data-fa="اصلاح کیفوز">Kyphosis correction</li>
+            <li data-en="Complex spinal deformities" data-fa="دفورمیتی‌های پیچیده ستون فقرات">Complex spinal deformities</li>
+            <li data-en="Spinal reconstruction and fusion" data-fa="بازسازی و فیوژن ستون فقرات">Spinal reconstruction and fusion</li>
           </ul>
+
         </div>
 
         <div class="service-card">
+
           <h3 data-en="Degenerative Spine Disorders"
               data-fa="بیماری‌های دژنراتیو ستون فقرات">
             Degenerative Spine Disorders
           </h3>
 
           <ul>
-            <li data-en="Cervical and lumbar disc herniation"
-                data-fa="فتق دیسک گردن و کمر">
-              Cervical and lumbar disc herniation
-            </li>
-            <li data-en="Spinal canal stenosis"
-                data-fa="تنگی کانال نخاعی">
-              Spinal canal stenosis
-            </li>
-            <li data-en="Foraminal stenosis"
-                data-fa="تنگی فورامن">
-              Foraminal stenosis
-            </li>
-            <li data-en="Cervical myelopathy and radiculopathy"
-                data-fa="میلوپاتی و رادیکولوپاتی گردنی">
-              Cervical myelopathy and radiculopathy
-            </li>
-            <li data-en="Spondylolisthesis and spinal instability"
-                data-fa="اسپوندیلولیستزیس و ناپایداری ستون فقرات">
-              Spondylolisthesis and spinal instability
-            </li>
+            <li data-en="Cervical and lumbar disc herniation" data-fa="فتق دیسک گردن و کمر">Cervical and lumbar disc herniation</li>
+            <li data-en="Spinal canal stenosis" data-fa="تنگی کانال نخاعی">Spinal canal stenosis</li>
+            <li data-en="Foraminal stenosis" data-fa="تنگی فورامن">Foraminal stenosis</li>
+            <li data-en="Cervical myelopathy and radiculopathy" data-fa="میلوپاتی و رادیکولوپاتی گردنی">Cervical myelopathy and radiculopathy</li>
+            <li data-en="Spondylolisthesis and spinal instability" data-fa="اسپوندیلولیستزیس و ناپایداری ستون فقرات">Spondylolisthesis and spinal instability</li>
           </ul>
+
         </div>
 
         <div class="service-card">
+
           <h3 data-en="Spinal Instrumentation & Fusion"
               data-fa="ابزارگذاری و فیوژن ستون فقرات">
             Spinal Instrumentation & Fusion
           </h3>
 
           <ul>
-            <li data-en="Pedicle screw fixation"
-                data-fa="پیچ‌گذاری پدیکولار">
-              Pedicle screw fixation
-            </li>
-            <li data-en="Spinal fusion procedures"
-                data-fa="جراحی‌های فیوژن ستون فقرات">
-              Spinal fusion procedures
-            </li>
-            <li data-en="Patient-specific 3D-printed guiding templates"
-                data-fa="گاید تمپلیت‌های اختصاصی بیمار با فناوری چاپ سه‌بعدی">
-              Patient-specific 3D-printed guiding templates
-            </li>
-            <li data-en="Revision spine surgery"
-                data-fa="جراحی مجدد ستون فقرات">
-              Revision spine surgery
-            </li>
+            <li data-en="Pedicle screw fixation" data-fa="پیچ‌گذاری پدیکولار">Pedicle screw fixation</li>
+            <li data-en="Spinal fusion procedures" data-fa="جراحی‌های فیوژن ستون فقرات">Spinal fusion procedures</li>
+            <li data-en="Patient-specific 3D-printed guiding templates" data-fa="گاید تمپلیت‌های اختصاصی بیمار با فناوری چاپ سه‌بعدی">Patient-specific 3D-printed guiding templates</li>
+            <li data-en="Revision spine surgery" data-fa="جراحی مجدد ستون فقرات">Revision spine surgery</li>
           </ul>
+
         </div>
 
         <div class="service-card">
+
           <h3 data-en="Spinal Trauma & Fractures"
               data-fa="تروما و شکستگی‌های ستون فقرات">
             Spinal Trauma & Fractures
           </h3>
 
           <ul>
-            <li data-en="Vertebral fractures"
-                data-fa="شکستگی‌های مهره‌ای">
-              Vertebral fractures
-            </li>
-            <li data-en="Spinal trauma and instability"
-                data-fa="تروما و ناپایداری ستون فقرات">
-              Spinal trauma and instability
-            </li>
-            <li data-en="Surgical stabilization"
-                data-fa="تثبیت جراحی ستون فقرات">
-              Surgical stabilization
-            </li>
+            <li data-en="Vertebral fractures" data-fa="شکستگی‌های مهره‌ای">Vertebral fractures</li>
+            <li data-en="Spinal trauma and instability" data-fa="تروما و ناپایداری ستون فقرات">Spinal trauma and instability</li>
+            <li data-en="Surgical stabilization" data-fa="تثبیت جراحی ستون فقرات">Surgical stabilization</li>
           </ul>
+
         </div>
 
         <div class="service-card">
+
           <h3 data-en="Vertebral Augmentation"
               data-fa="تقویت و بازسازی مهره‌ها">
             Vertebral Augmentation
           </h3>
 
           <ul>
-            <li data-en="Vertebroplasty"
-                data-fa="ورتبروپلاستی">
-              Vertebroplasty
-            </li>
-            <li data-en="Kyphoplasty"
-                data-fa="کیفوپلاستی">
-              Kyphoplasty
-            </li>
-            <li data-en="Vertebral cement augmentation"
-                data-fa="تزریق سیمان به مهره‌ها">
-              Vertebral cement augmentation
-            </li>
+            <li data-en="Vertebroplasty" data-fa="ورتبروپلاستی">Vertebroplasty</li>
+            <li data-en="Kyphoplasty" data-fa="کیفوپلاستی">Kyphoplasty</li>
+            <li data-en="Vertebral cement augmentation" data-fa="تزریق سیمان به مهره‌ها">Vertebral cement augmentation</li>
           </ul>
+
         </div>
 
         <div class="service-card">
+
           <h3 data-en="Spinal Tumors"
               data-fa="تومورهای ستون فقرات">
             Spinal Tumors
           </h3>
 
           <ul>
-            <li data-en="Primary and metastatic spinal tumors"
-                data-fa="تومورهای اولیه و متاستاتیک ستون فقرات">
-              Primary and metastatic spinal tumors
-            </li>
-            <li data-en="Intradural and extradural lesions"
-                data-fa="ضایعات داخل دورا و خارج دورا">
-              Intradural and extradural lesions
-            </li>
-            <li data-en="Spinal cord and nerve root tumors"
-                data-fa="تومورهای نخاع و ریشه‌های عصبی">
-              Spinal cord and nerve root tumors
-            </li>
+            <li data-en="Primary and metastatic spinal tumors" data-fa="تومورهای اولیه و متاستاتیک ستون فقرات">Primary and metastatic spinal tumors</li>
+            <li data-en="Intradural and extradural lesions" data-fa="ضایعات داخل دورا و خارج دورا">Intradural and extradural lesions</li>
+            <li data-en="Spinal cord and nerve root tumors" data-fa="تومورهای نخاع و ریشه‌های عصبی">Spinal cord and nerve root tumors</li>
           </ul>
+
         </div>
 
         <div class="service-card">
+
           <h3 data-en="Spinal Infection"
               data-fa="عفونت‌های ستون فقرات">
             Spinal Infection
           </h3>
 
           <ul>
-            <li data-en="Spondylodiscitis and discitis"
-                data-fa="اسپوندیلودیسکیت و دیسکیت">
-              Spondylodiscitis and discitis
-            </li>
-            <li data-en="Vertebral osteomyelitis"
-                data-fa="استئومیلیت مهره‌ای">
-              Vertebral osteomyelitis
-            </li>
-            <li data-en="Spinal epidural abscess"
-                data-fa="آبسه اپیدورال نخاعی">
-              Spinal epidural abscess
-            </li>
+            <li data-en="Spondylodiscitis and discitis" data-fa="اسپوندیلودیسکیت و دیسکیت">Spondylodiscitis and discitis</li>
+            <li data-en="Vertebral osteomyelitis" data-fa="استئومیلیت مهره‌ای">Vertebral osteomyelitis</li>
+            <li data-en="Spinal epidural abscess" data-fa="آبسه اپیدورال نخاعی">Spinal epidural abscess</li>
           </ul>
+
         </div>
 
         <div class="service-card">
+
           <h3 data-en="Other Neurosurgical Services"
               data-fa="سایر خدمات جراحی مغز و اعصاب">
             Other Neurosurgical Services
           </h3>
 
           <ul>
-            <li data-en="Spinal decompression surgery"
-                data-fa="جراحی دکمپرشن و آزادسازی فشار از نخاع و ریشه‌های عصبی">
-              Spinal decompression surgery
-            </li>
-            <li data-en="Selected minimally invasive spine procedures"
-                data-fa="جراحی‌های منتخب کم‌تهاجمی ستون فقرات">
-              Selected minimally invasive spine procedures
-            </li>
-            <li data-en="Brain tumor surgery"
-                data-fa="جراحی تومورهای مغزی">
-              Brain tumor surgery
-            </li>
-            <li data-en="Gamma Knife radiosurgery"
-                data-fa="رادیوسرجری گامانایف">
-              Gamma Knife radiosurgery
-            </li>
+            <li data-en="Spinal decompression surgery" data-fa="جراحی دکمپرشن و آزادسازی فشار از نخاع و ریشه‌های عصبی">Spinal decompression surgery</li>
+            <li data-en="Selected minimally invasive spine procedures" data-fa="جراحی‌های منتخب کم‌تهاجمی ستون فقرات">Selected minimally invasive spine procedures</li>
+            <li data-en="Brain tumor surgery" data-fa="جراحی تومورهای مغزی">Brain tumor surgery</li>
+            <li data-en="Gamma Knife radiosurgery" data-fa="رادیوسرجری گامانایف">Gamma Knife radiosurgery</li>
           </ul>
+
         </div>
 
       </div>
 
       <!-- PUBLIC HEALTHCARE AND PATIENT SUPPORT -->
+
       <div class="public-service">
 
         <h3 data-en="Public Healthcare & Patient Support"
@@ -826,7 +864,9 @@
     </div>
   </section>
 
+
   <!-- RESEARCH -->
+
   <section id="research">
     <div class="container">
 
@@ -845,54 +885,68 @@
       <div class="research-grid">
 
         <div class="research-card">
+
           <h3 data-en="Spine Surgery Research"
               data-fa="پژوهش در جراحی ستون فقرات">
             Spine Surgery Research
           </h3>
+
           <p data-en="Spinal biomechanics, surgical planning, spinal instrumentation, deformity correction and clinical outcomes."
              data-fa="بیومکانیک ستون فقرات، برنامه‌ریزی جراحی، ابزارگذاری، اصلاح دفورمیتی و پیامدهای بالینی جراحی.">
             Spinal biomechanics, surgical planning, spinal instrumentation, deformity correction and clinical outcomes.
           </p>
+
         </div>
 
         <div class="research-card">
+
           <h3 data-en="Artificial Intelligence & Neuroscience"
               data-fa="هوش مصنوعی و علوم اعصاب">
             Artificial Intelligence & Neuroscience
           </h3>
+
           <p data-en="Application of artificial intelligence, computational methods and data-driven approaches in neuroscience and clinical research."
              data-fa="کاربرد هوش مصنوعی، روش‌های محاسباتی و تحلیل داده‌محور در علوم اعصاب و پژوهش‌های بالینی.">
             Application of artificial intelligence, computational methods and data-driven approaches in neuroscience and clinical research.
           </p>
+
         </div>
 
         <div class="research-card">
+
           <h3 data-en="Neuro-oncology"
               data-fa="نوروانکولوژی">
             Neuro-oncology
           </h3>
+
           <p data-en="Brain tumors, molecular neuroscience, treatment outcomes and radiosurgery."
              data-fa="تومورهای مغزی، علوم اعصاب مولکولی، پیامدهای درمانی و رادیوسرجری.">
             Brain tumors, molecular neuroscience, treatment outcomes and radiosurgery.
           </p>
+
         </div>
 
         <div class="research-card">
+
           <h3 data-en="Clinical Neuroscience"
               data-fa="علوم اعصاب بالینی">
             Clinical Neuroscience
           </h3>
+
           <p data-en="Translational neuroscience and clinical research in neurological and neurosurgical disorders."
              data-fa="علوم اعصاب ترجمانی و پژوهش‌های بالینی در بیماری‌های نورولوژیک و جراحی مغز و اعصاب.">
             Translational neuroscience and clinical research in neurological and neurosurgical disorders.
           </p>
+
         </div>
 
       </div>
     </div>
   </section>
 
+
   <!-- PUBLICATIONS -->
+
   <section id="publications">
     <div class="container">
 
@@ -903,9 +957,9 @@
       </h2>
 
       <p class="section-subtitle"
-         data-en="For a complete and updated list of publications, citations and academic activities, please visit the following research profiles."
-         data-fa="برای مشاهده فهرست کامل و به‌روز مقالات، ارجاعات علمی و فعالیت‌های پژوهشی، به پروفایل‌های زیر مراجعه فرمایید.">
-        For a complete and updated list of publications, citations and academic activities, please visit the following research profiles.
+         data-en="More than 100 scientific publications. For a complete and updated list of publications, citations and academic activities, please visit the following research profiles."
+         data-fa="بیش از ۱۰۰ مقاله علمی منتشرشده. برای مشاهده فهرست کامل و به‌روز مقالات، ارجاعات علمی و فعالیت‌های پژوهشی، به پروفایل‌های زیر مراجعه فرمایید.">
+        More than 100 scientific publications. For a complete and updated list of publications, citations and academic activities, please visit the following research profiles.
       </p>
 
       <div class="profile-links">
@@ -929,7 +983,9 @@
     </div>
   </section>
 
+
   <!-- CLINICS -->
+
   <section id="clinics">
     <div class="container">
 
@@ -948,72 +1004,89 @@
       <div class="clinics-grid">
 
         <div class="clinic-card">
+
           <div class="day"
                data-en="Saturday – Afternoon"
                data-fa="شنبه – عصر">
             Saturday – Afternoon
           </div>
+
           <h3 data-en="Alborz Central Clinic – Mahdieh Clinic"
               data-fa="کلینیک البرز مرکزی – کلینیک مهدیه">
             Alborz Central Clinic – Mahdieh Clinic
           </h3>
+
           <p data-en="Meydan-e Towhid, Nour-al-Hoda Street, Mahdieh Clinic"
              data-fa="میدان توحید، خیابان نورالهدی، کلینیک مهدیه">
             Meydan-e Towhid, Nour-al-Hoda Street, Mahdieh Clinic
           </p>
+
         </div>
 
         <div class="clinic-card">
+
           <div class="day"
                data-en="Sunday – Morning"
                data-fa="یکشنبه – صبح">
             Sunday – Morning
           </div>
+
           <h3 data-en="Rajaei Hospital Clinic"
               data-fa="کلینیک بیمارستان رجایی">
             Rajaei Hospital Clinic
           </h3>
+
           <p data-en="Rajaei Hospital"
              data-fa="بیمارستان رجایی">
             Rajaei Hospital
           </p>
+
         </div>
 
         <div class="clinic-card">
+
           <div class="day"
                data-en="Sunday – Afternoon"
                data-fa="یکشنبه – عصر">
             Sunday – Afternoon
           </div>
+
           <h3 data-en="Alborz Clinic 2"
               data-fa="کلینیک البرز ۲">
             Alborz Clinic 2
           </h3>
+
           <p data-en="Chaharrah-e Taleghani, above Mahjoob Pharmacy"
              data-fa="چهارراه طالقانی، طبقه بالای داروخانه محجوب">
             Chaharrah-e Taleghani, above Mahjoob Pharmacy
           </p>
+
         </div>
 
         <div class="clinic-card">
+
           <div class="day"
                data-en="Wednesday – Morning"
                data-fa="چهارشنبه – صبح">
             Wednesday – Morning
           </div>
+
           <h3 data-en="Imam Ali Hospital Clinic"
               data-fa="کلینیک بیمارستان امام علی">
             Imam Ali Hospital Clinic
           </h3>
+
           <p data-en="Imam Ali Hospital"
              data-fa="بیمارستان امام علی">
             Imam Ali Hospital
           </p>
+
         </div>
 
       </div>
 
       <div class="appointment-area">
+
         <h3 data-en="Online Appointment Booking"
             data-fa="نوبت‌دهی اینترنتی">
           Online Appointment Booking
@@ -1032,12 +1105,15 @@
            data-fa="دریافت نوبت">
           Book an Appointment
         </a>
+
       </div>
 
     </div>
   </section>
 
-  <!-- AFFILIATIONS -->
+
+  <!-- ACADEMIC AFFILIATIONS -->
+
   <section id="affiliations">
     <div class="container">
 
@@ -1072,10 +1148,67 @@
         </p>
 
       </div>
+
     </div>
   </section>
 
+
+  <!-- PATIENT FEEDBACK -->
+
+  <section id="patient-feedback">
+    <div class="container">
+
+      <h2 class="section-title"
+          data-en="Patient Feedback"
+          data-fa="نظرات و تجربه بیماران">
+        Patient Feedback
+      </h2>
+
+      <p class="section-subtitle"
+         data-en="Your feedback helps us improve the quality of care and patient experience."
+         data-fa="دیدگاه و تجربه شما به ما کمک می‌کند کیفیت خدمات درمانی و تجربه بیماران را بهبود دهیم.">
+        Your feedback helps us improve the quality of care and patient experience.
+      </p>
+
+      <div class="feedback-box">
+
+        <h3 data-en="Share Your Experience"
+            data-fa="تجربه خود را با ما به اشتراک بگذارید">
+          Share Your Experience
+        </h3>
+
+        <p data-en="Patients are welcome to share their experience of consultation, treatment and care. Feedback will be reviewed before any public display."
+           data-fa="بیماران گرامی می‌توانند تجربه خود از روند ویزیت، درمان و مراقبت را با ما به اشتراک بگذارند. نظرات پیش از انتشار عمومی بررسی خواهند شد.">
+          Patients are welcome to share their experience of consultation, treatment and care. Feedback will be reviewed before any public display.
+        </p>
+
+        <br>
+
+        <!-- Replace the URL below with your actual Google Form link -->
+
+        <a class="button"
+           href="YOUR_GOOGLE_FORM_LINK"
+           target="_blank"
+           rel="noopener"
+           data-en="Submit Your Feedback"
+           data-fa="ثبت نظر و تجربه">
+          Submit Your Feedback
+        </a>
+
+        <p class="feedback-note"
+           data-en="Please do not include sensitive medical information or personal identification details in your feedback. Public display of comments requires the patient's explicit consent."
+           data-fa="لطفاً در متن نظر خود اطلاعات پزشکی محرمانه یا اطلاعات هویتی و شخصی درج نکنید. انتشار عمومی نظرات منوط به رضایت صریح بیمار خواهد بود.">
+          Please do not include sensitive medical information or personal identification details in your feedback. Public display of comments requires the patient's explicit consent.
+        </p>
+
+      </div>
+
+    </div>
+  </section>
+
+
   <!-- CONTACT -->
+
   <section id="contact">
     <div class="container">
 
@@ -1111,14 +1244,20 @@
         </a>
 
       </div>
+
     </div>
   </section>
 
 </main>
 
+
+<!-- FOOTER -->
+
 <footer>
+
   <p>
     © <span id="year"></span>
+
     <span data-en="Dr. Parisa Azimi. All rights reserved."
           data-fa="دکتر پریسا عظیمی. تمامی حقوق محفوظ است.">
       Dr. Parisa Azimi. All rights reserved.
@@ -1126,34 +1265,49 @@
   </p>
 
   <p style="margin-top:7px;">
+
     <span data-en="Neurosurgery | Spine Surgery | Neuroscience"
           data-fa="جراحی مغز و اعصاب | جراحی ستون فقرات | علوم اعصاب">
       Neurosurgery | Spine Surgery | Neuroscience
     </span>
+
   </p>
+
 </footer>
 
+
+<!-- LANGUAGE SCRIPT -->
+
 <script>
+
   let currentLanguage = "en";
 
   function toggleLanguage() {
+
     currentLanguage = currentLanguage === "en" ? "fa" : "en";
+
     applyLanguage();
+
   }
 
   function applyLanguage() {
+
     const isPersian = currentLanguage === "fa";
 
     document.documentElement.lang = currentLanguage;
+
     document.body.classList.toggle("fa", isPersian);
 
     document.querySelectorAll("[data-en][data-fa]").forEach(element => {
+
       element.textContent = element.getAttribute(
         isPersian ? "data-fa" : "data-en"
       );
+
     });
 
     const languageButton = document.querySelector(".language-button");
+
     languageButton.textContent = isPersian ? "English" : "فارسی";
 
     document.title = isPersian
@@ -1161,9 +1315,11 @@
       : "Dr. Parisa Azimi | Neurosurgeon & Spine Surgeon";
 
     localStorage.setItem("preferredLanguage", currentLanguage);
+
   }
 
   document.addEventListener("DOMContentLoaded", function() {
+
     document.getElementById("year").textContent =
       new Date().getFullYear();
 
@@ -1174,7 +1330,9 @@
     }
 
     applyLanguage();
+
   });
+
 </script>
 
 </body>
