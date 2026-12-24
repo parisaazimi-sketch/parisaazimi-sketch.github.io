@@ -1,25 +1,41 @@
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- English Homepage -->
   <url>
     <loc>https://parisaazimi-sketch.github.io/</loc>
   </url>
 
+  <!-- Persian Homepage -->
   <url>
     <loc>https://parisaazimi-sketch.github.io/fa/</loc>
   </url>
 
+  <!-- English Vertebroplasty and Kyphoplasty -->
   <url>
     <loc>https://parisaazimi-sketch.github.io/vertebroplasty.html</loc>
   </url>
-  <url>
-  <loc>https://parisaazimi-sketch.github.io/spinal-tumors.html</loc>
-  <lastmod>2026-12-23</lastmod>
-</url>
 
-<url>
-  <loc>https://parisaazimi-sketch.github.io/fa/spinal-tumors.html</loc>
-  <lastmod>2026-12-23</lastmod>
-</url>
+  <!-- English Spinal Tumors -->
+  <url>
+    <loc>https://parisaazimi-sketch.github.io/spinal-tumors.html</loc>
+  </url>
+
+  <!-- Persian Spinal Tumors -->
+  <url>
+    <loc>https://parisaazimi-sketch.github.io/fa/spinal-tumors.html</loc>
+  </url>
+
+  <!-- Persian 3D Pedicle Screw Guide -->
+  <url>
+    <loc>https://parisaazimi-sketch.github.io/fa/3d-pedicle-screw-guide.html</loc>
+  </url>
+
+  <!-- Persian Vertebroplasty and Kyphoplasty -->
+  <url>
+    <loc>https://parisaazimi-sketch.github.io/fa/vertebroplasty.html</loc>
+  </url>
 
 </urlset>
+```
