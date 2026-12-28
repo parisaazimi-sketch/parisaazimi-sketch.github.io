@@ -1,44 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- English Homepage -->
   <url>
     <loc>https://parisaazimi-sketch.github.io/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
 
+  <!-- Persian Homepage -->
   <url>
     <loc>https://parisaazimi-sketch.github.io/fa/</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
 
+  <!-- Spinal Deformity - English -->
   <url>
     <loc>https://parisaazimi-sketch.github.io/spinal-deformity.html</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
 
+  <!-- Spinal Deformity - Persian -->
   <url>
     <loc>https://parisaazimi-sketch.github.io/fa/spinal-deformity.html</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
 
+  <!-- Spinal Tumors - English -->
   <url>
     <loc>https://parisaazimi-sketch.github.io/spinal-tumors.html</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
 
+  <!-- Spinal Tumors - Persian -->
   <url>
     <loc>https://parisaazimi-sketch.github.io/fa/spinal-tumors.html</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
 
+  <!-- Vertebroplasty and Kyphoplasty -->
   <url>
     <loc>https://parisaazimi-sketch.github.io/vertebroplasty.html</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
 
+  <!-- 3D Pedicle Screw Guide - Persian -->
   <url>
     <loc>https://parisaazimi-sketch.github.io/fa/3d-pedicle-screw-guide.html</loc>
-    <lastmod>2026-12-27</lastmod>
+  </url>
+
+  <!-- Spinal Stenosis - English -->
+  <url>
+    <loc>https://parisaazimi-sketch.github.io/spinal-stenosis.html</loc>
+  </url>
+
+  <!-- Spinal Stenosis - Persian -->
+  <url>
+    <loc>https://parisaazimi-sketch.github.io/fa/spinal-stenosis.html</loc>
   </url>
 
 </urlset>
