@@ -1,11 +1,11 @@
 https://parisaazimi-sketch.github.io/
 https://parisaazimi-sketch.github.io/fa/
-https://parisaazimi-sketch.github.io/spinal-deformity.html
-https://parisaazimi-sketch.github.io/fa/spinal-deformity.html
+https://parisaazimi-sketch.github.io/vertebroplasty.html
 https://parisaazimi-sketch.github.io/spinal-tumors.html
 https://parisaazimi-sketch.github.io/fa/spinal-tumors.html
-https://parisaazimi-sketch.github.io/vertebroplasty.html
 https://parisaazimi-sketch.github.io/fa/3d-pedicle-screw-guide.html
-https://parisaazimi-sketch.github.io/spinal-stenosis.html
 https://parisaazimi-sketch.github.io/fa/spinal-stenosis.html
-https://parisaazimi-sketch.github.io/mckenzie-exercises.html
+https://parisaazimi-sketch.github.io/fa/spinal-deformity.html
+https://parisaazimi-sketch.github.io/fa/mckenzie-exercises.html
+https://parisaazimi-sketch.github.io/lumbar-cervical-disc-surgery.html
+https://parisaazimi-sketch.github.io/fa/lumbar-cervical-disc-surgery.html
